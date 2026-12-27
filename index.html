@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Hubby Sir ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hearts-container"></div>
+
+  <main class="container">
+    <!-- STEP 1: Secret Nickname Gate -->
+    <section id="step-1" class="romantic-card active">
+      <div class="icon-badge">💌</div>
+      <h1>A Private Message For You</h1>
+      <p class="subtitle">Before unlocking my heart, answer one simple question...</p>
+      
+      <label for="nickname-input" class="input-label">How do I lovingly call you?</label>
+      <input 
+        type="text" 
+        id="nickname-input" 
+        placeholder="Type here..." 
+        autocomplete="off" 
+      />
+      
+      <button id="unlock-btn" class="btn primary-btn">Unlock My Heart ❤️</button>
+      <p id="error-1" class="error-text"></p>
+    </section>
+
+    <!-- STEP 2: Heartfelt & Thankful Message -->
+    <section id="step-2" class="romantic-card">
+      <div class="icon-badge">✨</div>
+      <h1>To My Dearest Hubby Sir</h1>
+      
+      <div class="letter-box">
+        <p id="love-letter">
+          Thank you for coming into my life and making every ordinary day feel extraordinary. 
+          Thank you for your patience, your kindness, your support in my studies and dreams, and the endless love you give me without ever asking for anything in return. 
+          Having you beside me is my greatest blessing, and I am grateful to Allah every single day for making you mine. ❤️
+        </p>
+      </div>
+
+      <button id="to-calendar-btn" class="btn primary-btn">Next Surprise →</button>
+    </section>
+
+    <!-- STEP 3: Nikkah Date Picker (Fixed to Year 2026) -->
+    <section id="step-3" class="romantic-card">
+      <div class="icon-badge">💍</div>
+      <h1>Our Sacred Milestone</h1>
+      <p class="subtitle">Select our special Nikkah date in 2026 to unlock your final surprise:</p>
+
+      <div class="calendar-wrapper">
+        <label for="nikkah-date" class="input-label">Our Nikkah Date (2026)</label>
+        <input 
+          type="date" 
+          id="nikkah-date" 
+          min="2026-01-01" 
+          max="2026-12-31" 
+          value="2026-06-01"
+        />
+      </div>
+
+      <button id="verify-date-btn" class="btn primary-btn">Reveal Final Surprise 🎁</button>
+      <p id="error-3" class="error-text"></p>
+    </section>
+
+    <!-- STEP 4: Surprise Video + Question & Reply Box -->
+    <section id="step-4" class="romantic-card">
+      <div class="icon-badge">🎬</div>
+      <h1>Forever Starts With You</h1>
+      <p class="subtitle">A special memory made just for you, Hubby Sir ❤️</p>
+
+      <div class="video-frame">
+        <video id="surprise-video" controls playsinline>
+          <source src="surprise.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="reply-section">
+        <h2 class="stare-question">"Why did you stare at me like this?" 👀❤️</h2>
+        <textarea 
+          id="hubby-reply" 
+          rows="3" 
+          placeholder="Write your honest answer here, Hubby Sir..."
+        ></textarea>
+        <button id="send-reply-btn" class="btn primary-btn">Send Reply to Me 💌</button>
+        <p id="reply-status" class="status-text"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
